@@ -1,0 +1,15 @@
+[build]
+  command = "node build.mjs"
+  publish = "public"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/app.enc.json"
+  [headers.values]
+    Cache-Control = "no-store"
